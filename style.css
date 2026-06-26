@@ -1,0 +1,198 @@
+/* 기본 스타일 초기화 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Malgun Gothic', sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.quiz-container {
+    background-color: #ffffff;
+    max-width: 600px;
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #1a3a5f;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #627d98;
+    font-size: 0.95rem;
+}
+
+/* 진행 바 */
+.progress-bar {
+    background-color: #e4e9f0;
+    height: 8px;
+    border-radius: 4px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progress {
+    background-color: #3ebd93;
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+/* 질문 영역 */
+#question-container {
+    margin-bottom: 20px;
+}
+
+#question-number {
+    color: #3ebd93;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+#question-text {
+    color: #1a3a5f;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    font-weight: bold;
+}
+
+/* 선택지 버튼 */
+#choices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.choice-btn {
+    background-color: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 20px;
+    font-size: 1rem;
+    color: #334155;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.choice-btn:hover {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+    transform: translateY(-1px);
+}
+
+.choice-btn:disabled {
+    pointer-events: none;
+}
+
+/* 피드백 및 해설 영역 */
+#explanation-container {
+    background-color: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 20px;
+    border-radius: 0 10px 10px 0;
+    margin-top: 20px;
+}
+
+.feedback-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.feedback-correct {
+    color: #16a34a;
+}
+
+.feedback-wrong {
+    color: #dc2626;
+}
+
+#explanation-text {
+    font-size: 0.95rem;
+    color: #374151;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* 일반 버튼 디자인 */
+button#next-btn, #result-box button {
+    background-color: #1a3a5f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+button#next-btn:hover, #result-box button:hover {
+    background-color: #11253e;
+}
+
+/* 결과 화면 */
+#result-box {
+    text-align: center;
+    padding: 20px 0;
+}
+
+#result-box h2 {
+    color: #1a3a5f;
+    margin-bottom: 10px;
+}
+
+.result-summary {
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+.score-display {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.score-display p {
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+#score-text {
+    font-size: 2rem;
+    color: #3ebd93;
+    margin-top: 5px;
+}
+
+.teacher-message {
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* 숨김 처리 클래스 */
+.hidden {
+    display: none !important;
+}
