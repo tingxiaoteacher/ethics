@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💡 도덕적 추론 생각 열기 퀴즈</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header>
+            <h1>💡 도덕적 추론 퀴즈</h1>
+            <p class="subtitle">수업 시작 전, 나의 도덕적 생각의 깊이를 확인해 볼까요?</p>
+        </header>
+
+        <div id="quiz-box">
+            <div class="progress-bar">
+                <div id="progress" style="width: 0%;"></div>
+            </div>
+            <div id="question-container">
+                <h2 id="question-number">Q1.</h2>
+                <p id="question-text">질문 내용이 여기에 들어갑니다.</p>
+            </div>
+            <div id="choices-container">
+                </div>
+            <div id="explanation-container" class="hidden">
+                <div class="feedback-title" id="feedback-title"></div>
+                <p id="explanation-text">해설 내용이 여기에 들어갑니다.</p>
+                <button id="next-btn" onclick="nextQuestion()">다음 문제로 ➡️</button>
+            </div>
+        </div>
+
+        <div id="result-box" class="hidden">
+            <h2>🎉 퀴즈 완료!</h2>
+            <p class="result-summary">오늘 배울 '도덕적 추론'에 참여할 준비가 되었습니다.</p>
+            <div class="score-display">
+                <p>나의 합리적 선택 점수</p>
+                <h3 id="score-text">0 / 3</h3>
+            </div>
+            <p class="teacher-message">정답을 맞히는 것보다 <strong>'왜 그런 선택을 했는지'</strong> 이유를 생각해보는 것이 중요합니다. 이제 선생님과 함께 진짜 수업으로 들어가 볼까요?</p>
+            <button onclick="restartQuiz()">다시 풀어보기 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
